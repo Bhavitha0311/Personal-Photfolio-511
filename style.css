@@ -1,0 +1,130 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+/* BLUE COLOR PALETTE */
+:root {
+    --blue-primary: #0d47a1;     /* Deep Blue */
+    --blue-light: #e3f2fd;       /* Very Light Blue */
+    --blue-medium: #1565c0;      /* Medium Blue */
+    --blue-soft: #bbdefb;        /* Soft Blue */
+    --text-dark: #0a1a2a;
+}
+
+/* NAVBAR */
+header {
+    background: var(--blue-primary);
+    padding: 15px 0;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 40px 0;
+    background: var(--blue-light);
+}
+
+.hero-name {
+    font-size: 32px;
+    margin-top: 12px;
+    color: var(--blue-primary);
+}
+
+.hero-tag {
+    font-size: 16px;
+    margin-top: 5px;
+    color: var(--text-dark);
+}
+
+/* CONTENT CONTAINER */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* SECTION CARD */
+.section-card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    border-left: 4px solid var(--blue-primary);
+}
+
+.section-card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: var(--blue-primary);
+}
+
+ul {
+    margin-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-chip {
+    background: var(--blue-soft);
+    padding: 8px 14px;
+    border-radius: 20px;
+    color: var(--blue-primary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+footer {
+    background: var(--blue-primary);
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 720px) {
+    .navbar ul {
+        display: none;
+    }
+}
